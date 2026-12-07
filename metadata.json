@@ -1,0 +1,6 @@
+{
+  "name": "Zenvioco",
+  "description": "Multi-category Indian e-commerce, hyperlocal marketplace, dairy subscriptions, and seller storefront platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
